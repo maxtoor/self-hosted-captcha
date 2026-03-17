@@ -1,0 +1,35 @@
+services:
+  captcha:
+    build: .
+    container_name: self-hosted-captcha
+    depends_on:
+      redis:
+        condition: service_healthy
+    ports:
+      - "3100:3000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3000
+      NODE_ENV: production
+      CAPTCHA_STORE: redis
+      REDIS_URL: redis://redis:6379
+      ALLOWED_ORIGINS: http://localhost:3100
+      CAPTCHA_TTL_MS: 300000
+      CAPTCHA_LENGTH: 6
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/ready"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+  redis:
+    image: redis:7-alpine
+    container_name: self-hosted-captcha-redis
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5

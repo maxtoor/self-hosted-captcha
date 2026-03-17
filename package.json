@@ -1,0 +1,22 @@
+{
+  "name": "self-hosted-captcha",
+  "version": "1.0.0",
+  "description": "Self-hosted CAPTCHA service with Docker",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "captcha",
+    "docker",
+    "self-hosted",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "redis": "^5.8.2",
+    "svg-captcha": "^1.4.0"
+  }
+}
