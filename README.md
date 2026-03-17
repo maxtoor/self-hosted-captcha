@@ -81,7 +81,7 @@ Per un deploy semplice ma realistico:
 4. Esponi solo il proxy verso internet
 5. Usa `/ready` per health check e restart automatici
 
-Guida piu' completa in [docs/deployment.md](/Users/master/Desktop/capcha/docs/deployment.md).
+Guida piu' completa in [docs/deployment.md](docs/deployment.md).
 
 ## API
 
@@ -125,7 +125,7 @@ Liveness probe del servizio.
 
 Readiness probe con check del backend di storage.
 
-Esempi d'integrazione in [docs/integration.md](/Users/master/Desktop/capcha/docs/integration.md).
+Esempi d'integrazione in [docs/integration.md](docs/integration.md).
 
 ## Configurazione
 
@@ -144,7 +144,7 @@ Esempi d'integrazione in [docs/integration.md](/Users/master/Desktop/capcha/docs
 - `RATE_LIMIT_VERIFY_WINDOW_MS`: finestra del rate limit per `POST /api/captcha/verify`
 - `RATE_LIMIT_VERIFY_MAX`: massimo tentativi per IP nella finestra di verifica
 
-File esempio: [.env.example](/Users/master/Desktop/capcha/.env.example)
+File esempio: [.env.example](.env.example)
 
 ## Note operative
 
@@ -154,6 +154,6 @@ File esempio: [.env.example](/Users/master/Desktop/capcha/.env.example)
 
 ## Documentazione aggiuntiva
 
-- [docs/deployment.md](/Users/master/Desktop/capcha/docs/deployment.md): deploy, reverse proxy, checklist pre-release
-- [docs/integration.md](/Users/master/Desktop/capcha/docs/integration.md): esempi d'integrazione frontend/backend
-- [docs/troubleshooting.md](/Users/master/Desktop/capcha/docs/troubleshooting.md): problemi comuni e verifiche rapide
+- [docs/deployment.md](docs/deployment.md): deploy, reverse proxy, checklist pre-release
+- [docs/integration.md](docs/integration.md): esempi d'integrazione frontend/backend
+- [docs/troubleshooting.md](docs/troubleshooting.md): problemi comuni e verifiche rapide
